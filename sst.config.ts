@@ -44,7 +44,7 @@ export default $config({
     });
 
     const all = Object.values(secrets);
-    const fn = { runtime: "nodejs22.x" as const, link: [...all, steps], environment };
+    const fn = { runtime: "nodejs24.x" as const, link: [...all, steps], environment };
 
     if (!paused) {
       steps.subscribe(
